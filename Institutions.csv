@@ -1,0 +1,967 @@
+ID,Name,City,State/Province,Country
+1,Beihang Univeristy,Beijing,,China
+2,North China Electric Power Univercity,Changping,Beijing,China
+3,Sichuan University,Chengdu,Sichuan,China
+4,"Shandong University, Shandong, China",Jinan,Shandong,China
+5,Sun Yat-sen University,GuangZhou,GuangDong,China
+6,BeiJing University Of Post And Telecommunication,Beijing,Beijing,China
+7,"South China Normal University, Guangzhou, P.R. China",Guangzhou,Guangdong,China
+8,Shanghai University of Finance and Economics,Shanghai,Shanghai,China
+9,Nankai University,Tianjin,,China
+10,Shanghai University of Electric Power,Shanghai,,China
+11,Huazhong Agricultural University,Wuhan,Hubei,China
+12,Southwest Jiaotong University,CHENGDU,SICHUAN,China
+13,BNU-HKBU United International College,Zhuhai,Guangdong,China
+14,Tianjin University of Commerce,Tianjin,China Mainland,China
+15,High School Affiliated to People's University (RDFZ),Beijing,,China
+16,Southwestern University of Finance and Economics,Chengdu,Sichuan,China
+17,Huazhong Agriculture University,WuHan,Hubei,China
+18,shenyang jianzhu university,shenyang,Liaoning,China
+19,Idaho State University,Pocatello,ID,USA
+20,University of Science and Technology of China,Hefei,Anhui,China
+21,Northwestern Polytechnical University,Xi'an,Shaanxi,China
+22,Tongji University,shanghai,Shanghai,China
+23,Shijiazhuang Tiedao University,Shijiazhuang,Hebei,China
+24,Wuhan University,Wuhan,Hubei,China
+25,Fudan University,Shanghai,,China
+26,Shanxi University,Taiyuan,Shanxi,China
+27,South-Central University for Nationalities,WuHan,HuBei,China
+28,Chongqing University,Chongqing,Chongqing,China
+29,South China Normal University,Guangzhou,,China
+30,Economics,beijing,beijing,China
+31,East China University Of Science And Technology,Shanghai,Shanghai,China
+32,Beijing National Day School,Beijing,,China
+33,Beijing University of Aeronautics and Astronautics,Beijing,Beijing,China
+34,Renmin University of China,Beijing,Beijing,China
+35,school of mathematics,shanghai,shanghai,China
+36,University of International Business and Economics,Beijing,,China
+37,Shandong Institute of Business and Technology,Yantai,Shandong,China
+38,Officers College Of CAPF,ChengDu,SiChuan,China
+39,"School of Information, Renmin University of China",Beijing,Beijing,China
+40,Panzhihua University,Pan Zhihua,SiChuan,China
+41,Peking University,Beijing,,China
+42,Donghua University,Shanghai,Shanghai,China
+43,Beijing Normal University,Beijing,China,China
+44,East China Institute of Technology,Nanchang,Jiangxi,China
+45,Guangdong University of Foreign Studies,Guangzhou,Guangdong,China
+46,Capital University of Economics and Business,Beijing,,China
+47,Institute of Microelectronics,Beijing,Beijing,China
+48,"Nankai university ,China",Tianjing,Tianjing,China
+49,Lanzhou university,lanzhou,Gansu,China
+50,Nanjing University,"Haian,Nantong",Jiangsu,China
+51,Xi'an University of Posts and Telecommunications,Xi'an,Shaanxi,China
+52,Southern Medical University,Guangzhou,Guangdong Province,China
+53,Harbin Institute of Technology,Harbin,Heilongjiang,China
+54,Dalian Maritime University,Dalian,Liaoning,China
+55,Zhejiang University,Hangzhou,Zhejiang,China
+56,Zhongnan University of Economics and Law,Wuhan,Hubei,China
+57,ZUEL,wuhan,hubei,China
+58,East China Normal University,Shanghai,,China
+59,"FuYang Normal College, AnHui, China.",FuYang,,China
+60,"Fuyang Normal College, Anhui province, China.",Fuyang,yingzhou,China
+61,Shanghai Jiao Tong University,Shanghai,Shanghai,China
+62,North China Electric Power University,Baoding,Hebei Province,China
+63,Hainan University,HaiKou,HaiNan,China
+64,School of Electrical Engineering,Wuhan,Hubei,China
+65,Sacred Heart University,Fairfield,CT,USA
+66,"School of Engineering,Sun Yat-Sen University",Guangzhou,Guangdong,China
+67,WuHan University Of Tecnology,WuHan,HuBei,China
+68,Shandong University of Science and Technology,Qingdao,P.R.China,China
+69,Shenyang Pharmaceutical University,Benxi,Liaoning,China
+70,"School of Reliability and Systems Engineering,Beihang University",Beijing,Beijing,China
+71,Yunnan Normal University,Kunming,Yunnan Province,China
+72,Columbia University,New York,NY,USA
+73,South China Agricultural University,Guangzhou,Guangdong,China
+74,the city college of jilin jianzhu university,Changchun City,jilin,China
+75,Beijing University of Technology,Beijing,Beijing,China
+76,Taiyuan University,jinzhong,shanxi,China
+77,Dalian Institute of Science and Technology,Dalian,Liaoning,China
+78,Inner Mongolia Agricultural University,Hohhot,,China
+79,Dongbei University of Finance and Economics,Dalian,Liaoning Province,China
+80,University of International Business and Economy,Beijing,Chaoyang,China
+81,University of International Business and Economics of China,Beijing,,China
+82,Shanghai Universtiy of Finance and Economics,Shanghai,,China
+83,Undergraduate course,Xi'an,Shan Xi,China
+84,Hefei No.8 high school,Hefei,Anhui,China
+85,Communication University of China,Beijing,,China
+86,Civil Aviation University of China,Tianjin,,China
+87,"College of Science, Northeastern University, China",Shenyang,Liaoning,China
+88,Southeast University,NANJING,JIANGSU,China
+89,Xiamen University,Xiamen,Fujian,China
+90,University of Internetional Business and Economics,Beijing,,China
+91,Shanghai University of Financial & Economics,Shanghai,,China
+92,Hexi University,Zhangye,Gansu,China
+93,Beijing Institute of Technology,Beijing,Beijing,China
+94,Xi'an University of Architecture and Technology,Xi'an,Shaanxi,China
+95,University of Shanghai for Science and Technology,Shanghai,Shanghai,China
+96,Universith of International Business and Economics,Beijing,,China
+97,Southwest University of Finance and Economics,Chengdu,Sichuan,China
+98,University of Business and Economics,Beijing,Beijing,China
+99,Cheng Yi College of Jimei University,Xiamen,Fujian,China
+100,USTC,Hefei,Anhui,China
+101,"University of International Business and Economics, China",Beijing,Beijing,China
+102,UIBE,Beijing,,China
+103,Shanghai Jiao Tong Univeresity,Shanghai,Shanghai,China
+104,Sichuan Uinversity,Chengdu,Sichuan,China
+105,Sun Yat-sen University&Peking University&Peking University,Guangzhou,,China
+106,School of Statistics,Beijing,,China
+107,Shandong university,Jinan,Shandong,China
+108,Guangdong University of Finance,Guangzhou,GuangDong,China
+109,Nanjing University of Information Science & Technology,"Nanjing,Jiangsu Province",,China
+110,Wheaton College (IL),Wheaton IL,IL,USA
+111,Heilongjiang College of Construction,Harbin,Heilongjiang,China
+112,Shenyang Normal University,Shenyang,Liaoning,China
+113,Ningxia University,Yinchuan,the Ningxia Hui Autonomous Region,China
+114,Minzu University of China,Beijing,Beijing,China
+115,Shiyuan College of Guangxi Teachers Education University,Nanning,Guangxi,China
+116,Yangtze University,Jingzhou,Hubei,China
+117,Nanjing University of Information Science and Technology,Nanjing,Jiangsu,China
+118,Hangzhou Normal University,Hangzhou,Zhejiang,China
+119,Changchun University of Science and Technology,Changchun,Jilin,China
+120,Heilongjiang University,Harbin,Heilongjiang,China
+121,Zhongnan University Of Economics And Laws,Wuhan,Hubei,China
+122,He'nan Normal University,xinxiang,Henan,China
+123,Central University of Finance and Ecomomics,Beijing,Asia,China
+124,"State University of New York, University at Buffalo",Buffalo,NY,USA
+125,Huazhon university of science and technology,Wuhan,Hubei,China
+126,BeijingÂ UniversityÂ ofÂ Post and Telecommunication,Beijing,Beijing,China
+127,Kunming University of Science and Technology,Kunming,Yunnan,China
+128,Sichuan Agricultural University,Ya'an,Sichuan,China
+129,South University of Science and Technology of China,Shenzhen,Guangdong,China
+130,Henan normal university,xinxiang,henan,China
+131,University of Science and Technology Beijing,Beijing,Beijing,China
+132,University of International and Economics,Beijing,,China
+133,Universitiy of International Business and Economics,Beijing,,China
+134,The University of International Business and Economics,Being,,China
+135,University of International Business and Econmics,Beijing,Beijing,China
+136,IUPUI,Indianapolis,IN,USA
+137,Anqing Normal University,Anqing,Anhui,China
+138,Ningbo University,Ningbo,ZheJiang,China
+139,Wu Han University,WuHan,HuBei,China
+140,Statistic,Beijing,,China
+141,Zhengzhou University,Zhengzhou,Henan,China
+142,shenyangjianzhu university,shenyang,liaoning,China
+143,University of International and Business Economics,"Beijing,China",,China
+144,University of Colorado Boulder,Boulder,CO,USA
+145,"Beijing Normal University, Zhuhai",Zhuhai,,China
+146,"School of Engineering, Sun Yat-Sen University",Guangzhou,Guangdong,China
+147,University of International Business&Economics,Beijing,Beijing,China
+148,Chengdu University of Information Technology,Chengdu City,Si Chuan Province,China
+149,"Math Institution ,Beihang University",Beijing,China,China
+150,"No. 10, Huixin Dongjie, Chaoyang District, Beijing, P.R. China",Beijing,Beijing,China
+151,Beijing Forestry University,Beijing,,China
+152,Beihua University,Jilin,Jilin,China
+153,School of mathematics and statistics,Beijing,Beijing,China
+154,PLA Imformation Engineering University,ZhengZhou,HeNan,China
+155,Shandong Normal University,Jinan,Shandong,China
+156,Officer's college of CAPF,Chengdu,Sichuan,China
+157,Tianjin University of Science and Technology,TianJin,TianJin,China
+158,Inner Mongolia University,Hohhot,Inner Monglia,China
+159,Qingdao Technical Colleage,Qingdao,Shandong,China
+160,Hohai University,Nanjing,Jiangsu,China
+161,"National Engineering Research Center for Multimedia Software, Wuhan University",Wuhan,Hubei,China
+162,Guangdong University of Technology,Guangzhou,Guangdong,China
+163,SOUTH WEST JIAOTONG UNIVERSITY,CHENG DU,SI CHUAN,China
+164,Shanghai University of Finance and Ecomonics,Shanghai,,China
+165,Shanghai JiaoTong University,Shanghai,,China
+166,China University of Geosciences (Wuhan),Wuhan,Hubei,China
+167,University,Beijing,,China
+168,Sichuan Agriculture University,Chengdu,Sichuan,China
+169,Anhui University Of Science & Technology,Huainan,Anhui,China
+170,SYSU,Guangzhou,Guangzhou,China
+171,The University Of International Business Economics,Beijing,Beijing,China
+172,Qinghai University,Xining,Qinghai,China
+173,Shanghai University of Finanace and Economics,Shanghai,Shanghai,China
+174,Business School of the University of International Business and Economics,Beijing,Beijing,China
+175,"Heilongjiang University, China",Harbin,Heilongjiang,China
+176,Tianjin Foreign Studies University,Tianjin,Tianjin,China
+177,South China University of Technology,Guangzhou,Guangdong,China
+178,Central China Normal University,Wuhan,HUBEI,China
+179,Tsinghua University,Beijing,China,China
+180,Heilongjiang Institute of Technology,"Harbin,Heilongjiang Province,China",Heilongjiang,China
+181,Shenyang Aerospace University,Shenyang,Liaoning,China
+182,China Pharmaceutical University,Nanjing City,Jiangsu,China
+183,XIDIAN UNIVERSITY,Xi'an,Shaanxi,China
+184,Renmin University,Beijing,Beijing,China
+185,Shenyang University,ShenYang,LiaoNing,China
+186,TianJin university,TianJin,TianJin,China
+187,"School of Mathematical Sciences, Beijing Normal University",Beijing,Beijing,China
+188,South China Normal Univercity,Guangzhou,China,China
+189,Dalian University of Technology,Dalian,,China
+190,Nanjing University of Posts and Telecommunications,Nanjing,JiangSu,China
+191,Huangzhong University of Science and Technology,Wuhan,Hubei,China
+192,South China Institute of Software Engineering. GU,Guangzhou,Guangdong,China
+193,China University of Geosciences(Wuhan),Wuhan,Hubei,China
+194,Ocean University of China,Shandong,Qingdao,China
+195,College of Petroleum Engineering,Qingdao,Shandong,China
+196,The Huazhong University of Science and Technology,Wuhan,Hubei Province,China
+197,China University of Geosciences,Wuhan,Hubei,China
+198,Shanghai University of Finance & Economics,Shanghai,Shanghai,China
+199,professor,Beijing,,China
+200,China University of Petroleum,Qingdao,Shandong,China
+201,Changsha University,Changsha,Hunan,China
+202,Jinjiang College of Sichuan University,meishan,Sichuan,China
+203,University of Michigan-Shanghai Jiao Tong University Joint Institute,Shanghai,,China
+204,Sichuan Normal University,Chengdu,Sichuan,China
+205,Wuhan University of Science and Technology,Wuhan,Hubei,China
+206,Jilin University,Changchun,Jilin Province,China
+207,Jilin University of Finance and Economics,Changchun,Jinlin,China
+208,China University of Petroleum (East China),Qingdao,Shandong,China
+209,Sichuan University Jinjiang College,meishan,Sichuan,China
+210,Huazhong University of Science&Technology,Wuhan,Hubei,China
+211,South China University of China,Guangzhou,,China
+212,Huazhong University Of Science & Technlology,Wuhan,Hubei,China
+213,Tsinghua Univeristy,Beijing,Beijing,China
+214,shanghai Normal University,shanghai,China,China
+215,Zhejiang Normal University,Jinhua,Zhejiang,China
+216,Stanford University,Stanford,CA,USA
+217,University of Macau,macau,macau,China
+218,Yunnan University,Kunming,,China
+219,Tianjin University of Technology and Education,Tianjin,Tianjin,China
+220,Hebei University of Technology,Tianjin,,China
+221,Hebei Normal University,Shijiazhuang,Hebei,China
+222,North China Electric Power University Baoding,Baoding,Hebei,China
+223,Huazhong University of Science and Technology,Wuhan,Hubei,China
+224,Capital Medical University,Beijing,Beijing,China
+225,Luoyang Institute of Science and Technology,Luoyang,Henan,China
+226,Shanghai university of finace and economic,Shanghai,Shanghai,China
+227,Informantion Engineering,Dalian,Liaoning,China
+228,Iinformantion Engineering,Dalian,Liaoning,China
+229,Changchun architecture &civil engineering college,Changchun,Jilin,China
+230,Shandong Agricultural University,Tai'an City,Shandong,China
+231,Shenyang Ligong University,Shenyang,Liaoning,China
+232,Information Engineering,Dalian,Liaoning,China
+233,Harbin University of Commerce,Harbin,Heilongjiang,China
+234,Chongqing Normal University,Chongqing,Chongqing,China
+235,China University of Geoscience (Wuhan),Wuhan,Hubei,China
+236,Lanzhou University of Technology,Lanzhou,Gansu,China
+237,Lan Zhou University of Technology,Lan Zhou,Gansu,China
+238,Southwestern University of Finance and Economy,Chengdu,SiChuan,China
+239,China Three Gorges University,Yichang,Hubei,China
+240,East China University of Political Science and Law,Shanghai,Shanghai,China
+241,Shenyang Agricultural University,SHENYANG,LIAONING,China
+242,University of South China,Hengyang,Hunan,China
+243,Shandong Univercity,Jinan,Shandong Province,China
+244,SUNY New Paltz University,New Paltz,NY,USA
+245,"University of California, Los Angeles",Los Angeles,CA,USA
+246,Dalian University,Dalian city,liaoning,China
+247,SHANGHAI UNIVERSITY OF FINANCE AND ECONAMICS,SHANGHAI,SHANGHAI,China
+248,University of Science and Technology of China (USTC),Hefei,Anhui,China
+249,Naval Aeronautical and Astronautical University,Yantai,Shandong,China
+250,Tianjin Polytechnic University,Tianjin,Tianjin,China
+251,"College of Science, North China University of Technology",Beijing,Beijing,China
+252,Liaoning University,Shenyang,Liaoning,China
+253,Tianjin University of Finance and Economics,Tianjin,Tianjin,China
+254,Gansu Agricultural University,Lanzhou,Gansu,China
+255,Southwest Jiaotong University Hope College Â,Chengdu,Sichuan,China
+256,Beijing Technology and Business University,Beijing,,China
+257,Shandong University(Weihai),Weihai,Shandong,China
+258,"The school of management, University of Science and Technology of China",Hefei,Anhui,China
+259,The University of Texas at Dallas,Richardson,TX,USA
+260,University of Manchester,Manchester,,United Kingdom
+261,Milligan College,Milligan College,TN,USA
+262,University of Electronic Science and Technology of China,Chengdu,Sichuan,China
+263,Shanghai Experimental School,Shanghai,Shanghai,China
+264,City University of Hong Kong,Kowloon,,Hong Kong
+265,Changsha University of Science & Technology,Changsha,Hunan,China
+266,nanjing university of finance&economics,nanjing,jiangsu,China
+267,Berlin School of Economics and Law,Berlin,Berlin,Germany
+268,Ordos Collegeï¼ŒInner Mongolia University,Erdos,Inner Mongolia Autonomous Region,China
+269,Shenyang Institute of Engineering,Shenyang,Liaoning,China
+270,College of Applied Science.Jiang Xi University of Science and Technology,Ganzhou,Jiang Xi,China
+271,Chung Yuan Christian University,Chung Li,,Taiwan
+272,China University of Political Science and Law,Beijing,Beijing,China
+273,"College of Biochemical Engineering,Beijing Union University",Beijing,Beijing,China
+274,Zhejiang Sci-Tech University,Hangzhou,Zhejiang Province,China
+275,ShanDong University of Science and Technology4 years,Qingdao,Shandong,China
+276,Western Washington University,Bellingham,WA,USA
+277,Dalian Nationalities University,Dalian,China,China
+278,DaLian JiaoTong University,Dalian,Liaoning,China
+279,University of International Relations,Beijing,Beijing,China
+280,People's Public Security University of China,Beijing,Beijing,China
+281,Chengdu University of Technology,Chengdu,Sichuan,China
+282,Henan University of Science and Technology,Luoyang,Henan,China
+283,Xi'an University of Finance and Economics,XI'AN,Shaanxi,China
+284,School of Mathematical and Physical Science,Beijing,,China
+285,Century College of Beijing University of Posts and Telecommunications,Beijing,Beijing,China
+286,NC School of Science and Mathematics,Durham,NC,USA
+287,Woodside Priory School,Portola Valley,CA,USA
+288,Business College of Shanxi University,Taiyuan,Shanxi,China
+289,Henan Polytechnic University,Jiaozuo City,Henan Province,China
+290,Southwestern University of Finance and Economincs,Chengdu,Sichuan,China
+291,Shenyang Agriculture University,Shenyang,Liaoning,China
+292,Shaanxi University of Technology,Hanzhong,Shaanxi,China
+293,Chongqing Technology and Business University,Chongqing,,China
+294,Xijing University,Xi'an,Shaanxi,China
+295,P.R.China Beijing Normal University,Beijing,Beijing,China
+296,Mathematics,Shanghai,Shanghai,China
+297,Beihai College of Beihang University,Beihai,Guangxi,China
+298,UCSB,Santa Barbara,CA,USA
+299,Loyola University Maryland,Baltimore,MD,USA
+300,Wake Forest University,Winston Salem,NC,USA
+301,Wesleyan College,Macon,GA,USA
+302,"School of Architecture and Civil Engineering,Nantong University",Nan Tong,JiangSu,China
+303,Beijing University of Techonolgy,Beijing,Beijing,China
+304,Huazhong University of Science & Technology,Wuhan,Hubei,China
+305,College of science,Shanghai,Shanghai,China
+306,"Shanghai Jiaotong University, China",Shanghai,Shanghai,China
+307,New York University,New York,NY,USA
+308,"China University of Petroleum, Beijing",Beijing,,China
+309,Hexi Univercity,Zhangye,Gansu,China
+310,Southwestern University of Finance and Economic,Chengdu,Sichuan,China
+311,Northwest University,Xiâ€™an,Shaanxi Province,China
+312,Northwest A&F University,Yangling,Shannxi Province,China
+313,Southwestern University of Financial and Economics,Chengdu,SiChuan,China
+314,Shanghai University,Shanghai,,China
+315,Shandong University of Finance and Economics,Jinan,China,China
+316,Shenzhen Polytechnic,Shenzhen,,China
+317,Qilu University Of Technology,Jinan,Shandong,China
+318,Central South University,Changsha,Hunan,China
+319,Shandong Jiaotong University,Ji Nan,Shan Dong,China
+320,Qingdao University,Qingdao,Shandong,China
+321,Software Engineering,ShangHai,,China
+322,South Western University of Finance and Economics,"Chengdu City,Sichuan Province",,China
+323,Shaanxi University of Science & Technology,Xi'an,,China
+324,Anhui University of Finance and Economics,Bengbu,Anhui,China
+325,Beijing Language and Culture University,Beijing,Beijing,China
+326,Hohai University Changzhou Campus,Changzhou,Jiangsu,China
+327,Southwest University of Science and Technology,Mianyang,Sichuan,China
+328,Hohai University Wentian College,Maanshan,Anhui,China
+329,Shanghai Univisity,Shanghai,Shanghai,China
+330,Shanghai univercity,Shanghai,Shanghai,China
+331,Shanghai Jiading No.1 High School,Shanghai,Shanghai,China
+332,Department of Mathematics,Shanghai,,China
+333,QuFu Normal University,Qufu,Shandong,China
+334,Shanghai Lixin University of Commerce,Shanghai,,China
+335,Wuhan Polytechnic University,Wuhan,Hubei,China
+336,Beijing Jiaotong University,Beijing,,China
+337,Jilin University.,Changchun,Jilin,China
+338,shanghai,shanghai,shanghai,China
+339,Xi'an Jiaotong University,Xi'an,Shaanxi,China
+340,USMA,West Point,NY,USA
+341,Nantong University,Nantong,Jiangsu,China
+342,HARBIN ENGINEERING UNIVERSITY,HARBIN,HEILONGJIANG,China
+343,Chong Qing University,Shapingba,ChongQing,China
+344,Neijiang Normal University,Neijiang,Sichuan,China
+345,China University of Petrolem(Beijing),Beijing,Beijing,China
+346,Liaoning Technical University,Huludao,Liaoning,China
+347,Xi'an Jiaotong-Liverpool University,Suzhou,Jiangsu,China
+348,Xiangtan University,Xiangtan,Hunan,China
+349,Jiangxi Agricultural University,Nanchang,Jiangxi,China
+350,Nanjing Tech University,Nanjing,Jiangsu,China
+351,HuNan University,Changsha,HuNan,China
+352,Dalian Polytechnic University,Dalian,Liaoning,China
+353,Foshan University,Foshan,Guangdong,China
+354,Chengdu Technological University,chengdu,Sichuan,China
+355,Shanghai University of International Business and Economics,Shanghai,Shanghai,China
+356,Virginia Western,Roanoke,VA,USA
+357,Anhui Jianzhu University,Hefei,Anhui,China
+358,Peking Univ.,Beijing,Beijing,China
+359,"Sun Yat-sen University, Guangzhou",Guang Zhou,Asia,China
+360,Bethel University,Arden Hills,MN,USA
+361,Linfield College,McMinnville,OR,USA
+362,China Jiangsu University,Zhenjiang,Jiangsu,China
+363,Shanghai Finance University,Shanghai,,China
+364,Wuhan University of technology,Wuhan,Hubei,China
+365,Henan University of Economics and Law,Zhengzhou,Henan,China
+366,ShanDong University of Technology,ZiBo,ShanDong,China
+367,Shenzhen Institute of Information Technology,Shenzhen,GuangDong,China
+368,SKH Bishop Mok Sau Tseng Secondary School,Hongkong,Hongkong,China
+369,Nanjing Tech Uinversity,Nanjing,Jiangsu,China
+370,Chongqing University of Posts and Telecommunications,Chongqing,,China
+371,Shanghai Institute of Technology,Shanghai,Shanghai,China
+372,"Tianjin University, People's Republic of China",Tianjin,,China
+373,Dalian Ocean University,Dalian,Liaoning,China
+374,Anhui University,Hefei,Anhui,China
+375,Washington and Lee University,Lexington,VA,USA
+376,Pacific Lutheran University,Tacoma,WA,USA
+377,Cupertino High School,Cupertino,CA,USA
+378,Chongqing Jiaotong University,Chongqing,Nanping,China
+379,Shaoguan University,Shaoguan,Guangdong,China
+380,The Engineering & Technical college of Chengdu University of Technology,LESHAN,,China
+381,"Shanxi University, People's Republic of China",Taiyuan,Shanxi Province,China
+382,"Taizhou Institute of Sci.&Tech.,NUST",Taizhou,,China
+383,"Hunan University of Humanities,Science and Technology",Loudi,Hunan,China
+384,Nanjing Normal University Taizhou College,Taizhou,,China
+385,Nanjing University of Aeronautics and Astronautics,Nanjing,Jiangsu,China
+386,Guangzhou University,Guangzhou,Guangdong Province,China
+387,"school of architecture civil engineering, Nantong University",Nantong,JiangSu,China
+388,Qingdao Univrsity,Qingdao,Shandong,China
+389,Shanghai University of Finance & Economics (P R CHINA),Shanghai,,China
+390,Yantai University,Yantai,,China
+391,Montana Tech,Butte,MT,USA
+392,Chengdu Shishi Cambridge A-level Center,Chengdu,,China
+393,Math School,Xiamen,Fujian,China
+394,Huzhou University,Huzhou,Zhejiang,China
+395,Madonna University,Livonia,MI,USA
+396,"The University of Tennessee, Knoxville",Knoxville,TN,USA
+397,Liaoning Shihua University,Fushun,,China
+398,Nanjing University of Posts&Telecommunications,Nanjing,Jiangsu,China
+399,Nanjing University of Posts & Telecommunications,Nanjing,Jiangshu,China
+400,Huizhou University,Huizhou,Guangdong,China
+401,Eastern Oregon University,La Grande,OR,USA
+402,Second Military Medical University,Shanghai,Yangpu,China
+403,SouthwesternÂ UniversityÂ of Finance and Economics,Chengdu,Sichuan,China
+404,Inner Mongolia University of Technology,Hohhot,,China
+405,"Nankai University,China",Tianjin,Tianjin,China
+406,"Software Engineering Institute, East China Normal University",Shanghai,Shanghai,China
+407,National University of Singapore,Singapore,,Singapore
+408,NanChang Aeronautical University,NanChang,JiangXi,China
+409,Henan University of Science & Technology,Luoyang,Henan,China
+410,School of Digital Media and Design Art,Beijing,,China
+411,University of Science & Technology Beijing,Beijing,Beijing,China
+412,North China Electric poewr university,Bejing,Beijing,China
+413,Suzhou University of Science and Technology,Jiangsu,Suzhou,China
+414,South-west Jiaotong University,Chengdu,Sichuan,China
+415,WENZHOU UNIVERSITY,WENZHOU,ZHEJIANG,China
+416,Dongguan University of Technology,Dongguan,Guangdong,China
+417,Northeaster University (China),Shenyang,,China
+418,Hefei University of Technology,Hefei,Anhui,China
+419,SJTU-ParisTech Elite Institute of Technology,Shanghai,Shanghai,China
+420,China Welfare Institute,Shanghai,Shanghai,China
+421,College of Science and Technology of China Three Gorges University,YiChang,HuBei,China
+422,"University of Science and Technology,Beijing(USTB)",Beijing,Beijing,China
+423,Southwest University,Beibei,Chongqing,China
+424,Wuhan Universty,Wuhan,Hubei,China
+425,"Tianjin University, China",Tianjin,Tianjin,China
+426,Shenzhen University,Shenzhen,Guangdong Province,China
+427,Jiangsu Jianzhu Institute,Xuzhou,Jiangsu,China
+428,LongDong University,Qingyang,Gausu,China
+429,Shanxi Medical University,Taiyuan,Shanxi,China
+430,Software Engineering Institute,Shanghai,China,China
+431,Huaqiao University,Quan Zhou,Feng Ze,China
+432,Shangdong university,Jinan,Shandong Province,China
+433,Guilin University of Electronic Technology,Guilin,Guangxi,China
+434,Information,Beijing,,China
+435,NKU School of Mathematical Science,Tianjin,Tianjin,China
+436,Northeast Petroleum University,Daqing,Heilongjiang,China
+437,Hebei University,Baoding,Hebei,China
+438,University of Illinois,Urbana,IL,USA
+439,Institute of Information Technology of Guilin University of Electronic Technology,Guilin,Guangxi,China
+440,"Taishan University,China",Taian,Shandong,China
+441,Liaoning Technical Universty,Fuxin,,China
+442,Heilongjiang University of science and technology,Harbin,Heilongjiang,China
+443,Shanghai University of Finance and Economy,Shanghai,Shanghai,China
+444,"Department of Economics, Minzu University of China",Beijing,Beijing,China
+445,"University of International Bussiness and Economy,Beijing,China",Beijing,,China
+446,College of Computer and Control Engineering,Tian Jin,,China
+447,Xi'an Shiyou University,Xi'an,Shannxi,China
+448,Northeast Yucai Foreign Language School,shenyang,Liaoning,China
+449,Dalian Neusoft University of information,Dalian,Liaoning,China
+450,Hunan Normal University,Changsha,Hunan,China
+451,Leshan Normal University,Leshan,Sichuan,China
+452,School of Electronic and Engineering,Beijing,Beijing,China
+453,China University of Petroleum(East China),Qingdao,ShanDong province,China
+454,National University of defense technology,Changsha,Hunan,China
+455,WUHAN TEXTILE UNIVERSITY,WUHAN,HUBEI,China
+456,Jiangsu Normal University,Xuzhou,Jiangsu,China
+457,Southwestern University of Finance and Economics University,Chengdu,Sichuan,China
+458,Guizhou University,Guiyang,Guizhou,China
+459,Guangxi University,Nanning,Guangxi,China
+460,Henan University of Technology,Zhengzhou,Henan,China
+461,Hubei University of Economics,Wuhan,Hubei,China
+462,Hu Bei Univeristy of Economics,WuHan,HuBei,China
+463,Hu Bei University of Economics,WuHan,Hubei,China
+464,"Zhejiang University, China",Hangzhou,Zhejiang,China
+465,Henan University,Kaifeng,Henan,China
+466,Officer College of Chinese People's Armed Police Force,Chengdu,Sichuan,China
+467,Shanxi Agricultural University,Jinzhong,Shanxi,China
+468,China University of Geosciences(Beijing),Beijing,Beijing,China
+469,Nanyang Normal University,Nanyang,Henan,China
+470,JiangXi University of Science and Technology,Ganzhou,Jiangxi,China
+471,North China Electric Power University Science & Technology College,Baoding,Hebei,China
+472,Qiannan Normal College for Nationalities,Duyun,Guizhou,China
+473,Taiyuan University of Technology,Taiyuan,Shanxi,China
+474,Capital Normal University,Beijing,Beijing,China
+475,Anhui Normal University,Wuhu,,China
+476,South China Normal Uniyersity,Guangzhou,Guangdong,China
+477,The Capital University of Economics and Business,Beijing,Beijing,China
+478,The Engineering &technical College of Chengdu University of Technology,Leshan,Sichuan Province,China
+479,Hendrix College,Conway,AR,USA
+480,Virginia Western Community College,Roanoke,VA,USA
+481,Bloomsburg University,Bloomsburg,PA,USA
+482,Temple University,Philadelphia,PA,USA
+483,Meredith College,Raleigh,NC,USA
+484,Central Washington University,Ellensburg,WA,USA
+485,University of St. Thomas,Saint Paul,MN,USA
+486,Ludong University,Yantai,Shandong,China
+487,Franklin & Marshall College,Lancaster,PA,USA
+488,Xihua University,Chengdu,SiChuan,China
+489,The Southwestern University of Finance and Economics,Chengdu,Sichuan,China
+490,Hubei University,Wuhan,Hubei,China
+491,Institut Teknologi Bandung,Bandung,Jabar,Indonesia
+492,Binjiang College of Nanjing University of Information Science & Tecnology,Nanjing,Jiangsu,China
+493,Shanxi University of Finance and Economics,Taiyuan,Shanxi,China
+494,Shandong University of Science & Technology,Taian,Shandong,China
+495,Zhengzhou University Of Light Industry,Zhengzhou,Henan,China
+496,Zhengzhou University of Light Institution,Zhengzhou,Henan,China
+497,Wuhan Univercity,Wuhan,Hubei,China
+498,Chang'an University,Xi'an,Shaanxi,China
+499,Northeastern University,Shenyang,Liaoning,China
+500,University of International Business and Ecomomics,Beijing,Beijing,China
+501,"College of Sciences, Northeastern University",Shenyang,Liaoning,China
+502,Nanjing University of Science and Technology,Nanjing,Jiangsu,China
+503,Yancheng Teachers University,Yancheng,Jiangsu,China
+504,China Univercity of Geosciencesï¼ŒBeijing,Beijing,Beijing,China
+505,Inner Mongolia University For The Nationlities,Tongliao,Inner Mongolia Autonomous Region,China
+506,Guangdong Polytechnic Normal University,guangzhou,Guangdong,China
+507,The Chinese University of Hong Kong,Hong Kong,Hong Kong,China
+508,Shanghai University Of Engineering Science,ShangHai,SongJiang,China
+509,"College of Electronic Information and Optical Engineering, Nankai University",Tianjin,,China
+510,Georgetown College,Georgetown,KY,USA
+511,Union College,Schenectady,NY,USA
+512,Northeastern University at Qinhuangdao,Qinhuangdao,Hebei,China
+513,University of Science and Technology of Beijing,Beijing,,China
+514,Jiansu Jianzhu University,Xuzhou,Jiangsu,China
+515,JiangXi Normal University,NanChang,JiangXi,China
+516,Guangxi Teachers Education University,Nanning,Guangxi,China
+517,Zhejiang University of Science and Technology,Hangzhou,,China
+518,Shihezi University,Xinjiang,Shi Hezi,China
+519,Beijing Information Science & Technology University,Beijing,Haidian,China
+520,Zhejiang University City College,Hangzhou,Zhejiang,China
+521,Zhejiang Gongshang University,Hangzhou,Zhejiang,China
+522,Hunan University of Commerce,Changsha,Hunan,China
+523,Henan University of Urban Construction,Pingdingshan,Henan,China
+524,Yangzhou University,Yangzhou,,China
+525,Jiangxi University of Traditional Chinese Medicine,Nanchang,,China
+526,"121 Zhangjialukou, Huaxiang Fengtai District, Beijing,China",Beijing,Beijing,China
+527,The Hong Kong Polytechnic University,Hong Kong,,Hong Kong
+528,University of Science & Technology of China,Hefei,Anhui,China
+529,Xi'an University of Technology,Xi'an,Shaanxi,China
+530,James Madison University,Harrisonburg,VA,USA
+531,Xi'an University of Architechture&Technology,Xi'an,Shaanxi,China
+532,School of Computer Science and Techonology,Jinan,Shandong Province,China
+533,Institution of Information Science and Technology,Beijing,China,China
+534,UniversitÃ© de Technologie de CompiÃ¨gne,COMPIEGNE,,France
+535,University of Dayton,Dayton,OH,USA
+536,Goshen College,Goshen,IN,USA
+537,New York Institute of Technology,New York,NY,USA
+538,University of New Mexico,Albuquerque,NM,USA
+539,Western Connecticut State University,Danbury,CT,USA
+540,U.S. Air Force Academy,USAF Academy,CO,USA
+541,Lamar University,Beaumont,TX,USA
+542,Erasmus University Rotterdam,Rotterdam,,Netherlands
+543,Northwest Missouri State University,Maryville,MO,USA
+544,The Second Artillery Engineering University,Xi'an,Shaanxi,China
+545,"Shanghai U. of Finance and Economics, School of Economics",Shanghai,Shanghai,China
+546,China Jiliang University,Hangzhou,Zhejiang,China
+547,Huaihai Institute of Technology,Lianyungang,Jiangsu,China
+548,Nanchang University,Nanchang,Jiangxi,China
+549,Xi'an Eurasia University,Xi'an,Shaanxi,China
+550,China Agricultural University,Beijing,,China
+551,University of shanghai for Science&Technology,Shanghai,,China
+552,School of information& School of Science,Beijing,,China
+553,Zhejiang Chinese Medical University,Hangzhou,Zhejiang,China
+554,Institution of Thermal Science and Power Systems,HangZhou,ZheJiang,China
+555,PekingUniversity(PKU),Beijing,,China
+556,Renmin Universuty of China,Beijing,Beijing,China
+557,FuZhou College of Foreign Studies and Trade,Fuzhou,Fujian,China
+558,Gannan Normal University,Ganzhou,Jiangxi,China
+559,Guangdong University of Finance and Economics,Guangzhou,Guangdong,China
+560,Guangdong University of Finance & Economics,Guangzhou,Guangdong,China
+561,Fuzhou University,Fuzhou,Fujian,China
+562,Shanghai Kongjiang High School,Shanghai,,China
+563,Westminster College,Salt Lake City,UT,USA
+564,The University of Edinburgh,Edinburgh,MIdlothian,United Kingdom
+565,University of Shanghai for Science & Technology,Shanghai,Shanghai,China
+566,GUANGDONG PHARMACEUTICAL UNIVERSITY,Zhongshan,Guangdong,China
+567,Jacksonville University,Jacksonville,FL,USA
+568,University of Washington,Seattle,WA,USA
+569,University of Wisconsin-Stevens Point,Stevens Point,WI,USA
+570,Humboldt State University,Arcata,CA,USA
+571,Shanghai Foreign Language School,Shanghai,Shanghai,China
+572,Lawrence Technological University,Southfield,MI,USA
+573,Inner Mongolia University For The Nationalities,Tongliao,the Inner Mongolia Autonomous Region,China
+574,"Xitucheng 10th Road, Haidian District.Beijing Univ. of Posts and Telecomm. Beijing, Beijing 100876",Beijing,Beijing,China
+575,Shandong university of finance and economics in China,jinan,,China
+576,"Shenzhen University, China",Shenzhen,Guangdong,China
+577,Beijing Union University,Beijing,,China
+578,Hangzhou Normal University Qianjiang College,Hangzhou,Zhejiang,China
+579,Xiâ€™an University of Architecture and Technology,Xiâ€™an,Shaanxi Province,China
+580,Hannan University,Haikou,Hainan,China
+581,Fujian Agriculture and Forestry University,Fuzhou,Fujian,China
+582,Institute of Scientific & Engineering Computing,Hangzhou,Zhejiang,China
+583,Changsha University of Science and Technology,Changsha,Hunan,China
+584,"University of California, San Diego",La Jolla,CA,USA
+585,Wuhan Univ,Wuhan,Hubei,China
+586,Hunan Police Academy,Changsha,Hunan,China
+587,Guangdong University Of Finance and Economy,Guangzhou,Guangdong,China
+588,University of Science and Technology Liaoning,Anshan,Liaoning,China
+589,Guangdong University of Finance Economics,Guangzhou,Guangdong,China
+590,Shenyang Institute of Technology,Fushun,Liaoning,China
+591,East China Normal Univeristy,Shanghai,,China
+592,ZhengzhouÂ University,Zhengzhou,Henan,China
+593,Guangdong University of Finance and Econonmics,Guangzhou,,China
+594,North University of China,Taiyuan,Shanxi,China
+595,"China University of Geosciences, Beijing",Beijing,,China
+596,X1'an University of Architecture and Technology,Xi'an,Shaanxi,China
+597,Sam Houston State University,Huntsville,TX,USA
+598,Jinan University,Guanghzou,Guangdong,China
+599,Austin Peay State University,Clarksville,TN,USA
+600,School of Computer Science and Technology,Jinan,Shandong Province,China
+601,Zhejiang Industry & Trade Vocational College,Wenzhou,Zhejiang,China
+602,The University of Dallas,Irving,TX,USA
+603,University of North Texas,Denton,TX,USA
+604,University of Michigan,Ann Arbor,MI,USA
+605,Pacific University,Forest Grove,OR,USA
+606,University of Wisconsin-Madison,Madison,WI,USA
+607,University of Cambridge,Cambriddge,,United Kingdom
+608,Binghamton University (SUNY),Binghamton,NY,USA
+609,University of Colorado Denver,Denver,CO,USA
+610,Grand View University,Des Moines,IA,USA
+611,Wartburg College,Waverly,IA,USA
+612,concordia college NY,pleasantville,NY,USA
+613,Indiana University of Pennsylvania,Indiana,PA,USA
+614,Trinity,San Antonio,TX,USA
+615,Clemson University,Clemson,SC,USA
+616,Colorado College,Colorado Springs,CO,USA
+617,Zhejiang University of Technology,Hangzhou,,China
+618,West Anhui University,Luâ€™an,Anhui,China
+619,NORTH CHINA INSTITUTE OF SCIENCE AND TECHNOLOGY,BEIJING,BEIJING,China
+620,China University of Geosciences Beijing,Beijing,Haidian District,China
+621,Jinan University Zhuhai Campus,Zhuhai,GuangDong,China
+622,West Ahui University,Luâ€™an,Anhui,China
+623,Jiangxi University of Finance and Economics,Nanchang,Jiangxi,China
+624,"Tianjin University,China",Tianjin,Tianjin,China
+625,Zhejiang University of Finance and Economics,Hangzhou,Zhejiang,China
+626,Zhengzhou Information Engineering University,Zhengzhou,Henan,China
+627,Xi'an University of Architecture and Techonology,Xi'an,Shaanxi Province,China
+628,ZaoZhuang University,ZaoZhuang,ShanDong Province,China
+629,"China University of Geosciences,Beijing",Beijing,Beijing,China
+630,Naval Aeronautical Engineering Institute Qingdao Campus,Qingdao,Shandong,China
+631,Institution of Innovation; Northeastern University,Shenyang,Liaoning,China
+632,Renming University,Beijing,,China
+633,Xinjiang University,Urumchi,Xinjiang Autonomous Region,China
+634,ShuGuang School,Zigong,Sichuan,China
+635,Northeast Forestry University,Harbin,Heilongjiang,China
+636,Research Center of Control & Simulation; Northeastern University,Shenyang,Liaoning,China
+637,WuYi University,Wuyishan,Fujian,China
+638,Hebei United University,Tangshan,Hebei,China
+639,.Renmin University of China,Beijing,Beijing,China
+640,Department of Mathematics and Institute of Natural Sciences,SHANGHAI,SHANGHAI,China
+641,Xinyang Normal University,Xinyang,Henan,China
+642,Information Engineering University,Zhengzhou,Henan,China
+643,Tarim University,alaer,Sinkiang,China
+644,School of Materials and Metallurgy; Northeastern University,Shenyang,Liaoning,China
+645,College of Information Science and Engineering; Northeastern University,Shenyang,Liaoning,China
+646,Institute of Metallurgical Resource and Environmental Engineering ; Northeastern University,Shenyang,Liaoning,China
+647,Institute of Mechatronics Engineering; Northeastern University,Shenyang,Liaoning,China
+648,"School of Mechanical Engineering and Automation,Northeastern University",Shenyang,Liaoning,China
+649,Virtual reality and simulation; Northeastern University,Shenyang,Liaoning,China
+650,Institution of Intelligent Robots and Pattern Recognition; Northeastern University,Shenyang,Liaoning,China
+651,Institute of Artificial Intelligence and Robotics; Northeastern University,Shenyang,Liaoning,China
+652,College of Information Science & Engineering; Northeastern University,Shenyang,Liaoning,China
+653,Pattern Recognition;Northeastern University,Shenyang,Liaoning,China
+654,Institution of Metallurgy Resources and Environmental Engineering; Northeastern University,Shenyang,Liaoning,China
+655,Materials and metallurgy; Northeastern University,Shenyang,Liaoning,China
+656,Institute of Computer System;Northeastern University,Shenyang,Liaoning,China
+657,Institute of Electrical Engineering and Automation; Northeastern University,Shenyang,Liaoning,China
+658,Virtual reality and simulation;Northeastern University,Shenyang,Liaoning,China
+659,Truman State University,Kirksville,MO,USA
+660,Kansas State University,Manhattan,KS,USA
+661,China University of Geosciences (Beijing),Beijing,Beijing,China
+662,Tianjin Agricultural University,Tinjin,86,China
+663,Key Laboratory of Medical Image Computing; Northeastern University,Shenyang,Liaoning,China
+664,Communication University of ChinaÂ,Beijing,Beijing,China
+665,"School of Mechanical Engineering and Automation, Northeastern University",Shenyang,Liaoning,China
+666,Signal and information processing; Northeastern University,Shenyang,Liaoning,China
+667,Robotics and Automation; Northeastern University,Shenyang,Liaoning,China
+668,Sino-Dutch Biomedical and Information Engineering School; Northeastern University,Shenyang,Liaoning,China
+669,Institution of Pattern Recognition ;Northeastern University,Shenyang,Liaoning,China
+670,Pattern Recognition ;Northeastern University,Shenyang,Liaoning,China
+671,Shantou University,Shantou,Guangdong,China
+672,Key Laboratory of Ecological Utilization of Multi-metal Intergrown Ores of Ministry of Education &School of Materials and Metall,Shenyang,Liaoning,China
+673,Institution of Software; Northeastern University,Shenyang,Liaoning,China
+674,Southwest Petroleum University,Chengdu City,Sichuan Province,China
+675,Quanzhou Normal University,quanzhou,fujian,China
+676,Lehigh University,Bethlehem,PA,USA
+677,Belhaven University,Jackson,MS,USA
+678,Shandong University of Fianace and Economics,Jinan,Shandong,China
+679,"Ningbo Institute of Technology, Zhejiang University",Ningbo City,Zhejiang,China
+680,Xi'an Aeromautical Polytechnic Institute,Xi'an,Shaanxi,China
+681,"Shandong University of Science and Technology,",Tai'an city,Shandong province,China
+682,Hong Kong University of Science and Technology,Clear Water Bay-Kowloon,,Hong Kong
+683,Huazhong University of Science and Technolog,Wuhan,Hubei,China
+684,China University of Mining and Technology,Xuzhou,Jiangsu,China
+685,Tian Jin University,TianJin,TianJin,China
+686,"Wuhan University,China","Wuhan,China",Wuhan,China
+687,Wuhan Universtity,Wuhan,Hubei,China
+688,Electrical engineering,HangZhou,,China
+689,"School of Mathematical Sciences, Xiamen University",Xiamen,Fujian,China
+690,Tianjin Univ. of Commerce,Tianjin,Tianjin,China
+691,American Heritage School Plantation,Plantation,FL,USA
+692,Huainan Normal University,Huainan,Anhui,China
+693,Mount Holyoke College,South Hadley,MA,USA
+694,The University of Business and Economics,Beijing,,China
+695,Univeristy of International Business and Economics,Beijing,,China
+696,College of Software; Northeastern University,Shenyang,Liaoning,China
+697,Institute of Digital media technology; Northeastern University,Shenyang,Liaoning,China
+698,Software College; Northeastern University,Shenyang,Liaoning,China
+699,University of Illinois at Urbana-Champaign,Urbana,IL,USA
+700,Binzhou University,Binzhoou,Shandong,China
+701,Guangdong University of Petrochemical Technology,Maoming,Guangdong,China
+702,Jinling Institute of Technology,Nanjing,Jiangsu,China
+703,Hebei Finance University,Baoding,Hebei,China
+704,Liaocheng University,Liaocheng,Shandong,China
+705,HEBEI FANANCE UNIVERSITY,Baoding,Hebei,China
+706,Army Officer Academy,Hefei,Anhui,China
+707,Liaocheng Univ.,Liaocheng,Shandong,China
+708,University of Science and Technoloy of China,Hefei,Anhui,China
+709,Hangzhou Dianzi University,Hangzhou,Zhejiang,China
+710,The University of Shanghai for Science and Technology,Shanghai,Shanghai,China
+711,Shijiazhuang University,Shijiazhuang,Hebei,China
+712,Macau University of Science and Technology,Macau,,China
+713,Yunnan Minzu University,kunming,yunnan,China
+714,Faculty of Information Science and Engineering; Northeastern University,Shenyang,Liaoning,China
+715,School of Science of Tianjin University,Tian Jin,China,China
+716,"Northeastern University, China",Shenyang,Liaoning,China
+717,School of Information Science and Engineering; Northeastern University,Shenyang,Liaoning,China
+718,Harbin Medical University,Harbin,Hei Long Jiang,China
+719,JiangXi College of Construction,NanChang,JiangXi,China
+720,College of Sciences ; Northeastern University,Shenyang,Liaoning,China
+721,CentralÂ ChinaÂ NormalÂ University,Wuhan,Hubei,China
+722,Shanghai University for Science and Technology,Shanghai,Shanghai,China
+723,Institution of Maths ; Northeastern University,Shenyang,Liaoning,China
+724,School of Sciences;Northeastern University,Shenyang,Liaoning,China
+725,SOUTHWEST UNIVERSITY FOR NATIONALITIES,CHENGDU,SICHUAN,China
+726,Xuhai College of China University of Mining and Technology,Xuzhou,Jiangsu,China
+727,Huazhong Agricultural University Chutian College,Wuhan,Hubei,China
+728,"Xiamen University,China",Xiamen,Fujian,China
+729,Shenyang University of Technology,Shenyang,Liaoning,China
+730,Xuzhou Institute of Technology,Xuzhou,Jiangsu,China
+731,North China University of Water Resources and Electric Power,Zhengzhou,Henan Province,China
+732,Hubei University of Technology,Wuhan,Hubei Province,China
+733,Taizhou Ploytechnic College,Taizhou,Jiangsu,China
+734,Naval University of Engineering,Wuhan,Hubei,China
+735,Henan Institute of Science and Technology,Xinxiang,Henan,China
+736,Teacher,Beijing,Beijing,China
+737,Jinling High School,Nanjing,Jiang Su,China
+738,South-Center University For Nationalities,Wuhan,Hubei Province,China
+739,Physics School of Nankai University,Tianjin,Tianjin,China
+740,"City College, Wuhan University of Science and Technology",Wuhan,Hubei,China
+741,Chongqing University of Science and Technology,Chongqing,,China
+742,mathematics and systems science institute,Beijing,Beijing,China
+743,Fujian Normal University,Fuzhou,Fujian,China
+744,minzu univercity of China,Beijing,Beijing,China
+745,the Central University of Finance and Economics,Beijing,Beijing,China
+746,University of Delaware,Newark,DE,USA
+747,Kunming University,Kunming,Yunnan,China
+748,University of Richmond,RIchmond,VA,USA
+749,Rose-Hulman Institute of Technology,Terre Haute,IN,USA
+750,Quantitative Economics Research Institute of Nankai University,Tianjin,Tianjin,China
+751,Institution of Mathematics;Northeastern University,Shenyang,Liaoning,China
+752,Institution of Mathematics; Northeastern University,Shenyang,Liaoning,China
+753,University at Buffalo (SUNY),Buffalo,NY,USA
+754,Roger Williams University,Bristol,RI,USA
+755,College of Sciences,Shenyang,Liaoning,China
+756,Northern Kentucky University,Highland Heights,KY,USA
+757,Academy of Armored Forces Engineering,Beijing,Beijing,China
+758,University of Nebraska-Lincoln,Lincoln,NE,USA
+759,Institute of Systems Science; Northeastern University,Shenyang,Liaoning,China
+760,Colgate University,Hamilton,NY,USA
+761,Grinnell College,Grinnell,IA,USA
+762,Shippensburg University,Shippensburg,PA,USA
+763,Harvey Mudd College,Claremont,CA,USA
+764,University of Puget Sound,Tacoma,WA,USA
+765,Simpson College,Indianola,IA,USA
+766,"California State University, Fullerton",Fullerton,CA,USA
+767,Bryn Athyn College,Bryn Athyn,PA,USA
+768,Seattle Pacific University,Seattle,WA,USA
+769,South Dakota School of Mines & Technology,Rapid City,SD,USA
+770,University of Minnesota - Twin Cities,"Minneapolis,",MN,USA
+771,Duquesne University,Pittsburgh,PA,USA
+772,Ulster University,Bealfast,Northern Ireland,United Kingdom
+773,University of Wisconsin--River Falls,River Falls,WI,USA
+774,California Polytechnic State University,San Luis Obispo,CA,USA
+775,Dalhousie University,Halifax,Nova Scotia,Canada
+776,University of Adelaide,Adelaide,SA,Australia
+777,Department of Mathematics; Northeastern University,Shenyang,Liaoning,China
+778,East China Normal University(China),"Shanghai,China",Shanghai,China
+779,Harbin University of Science and Technology,Harbin,Heilongjiang,China
+780,Shandong University of Science and Technologyï¼ŒChina,Qingdao City,Shandong Province,China
+781,Huaiyin Normal University,Huaian,Jiangsu,China
+782,Air Force Engineering University,Xi'an,Shaanxi,China
+783,Chongqing University of Science &Technology,Chongqing,,China
+784,Chongqing University of Science & Technology,Chongqing,,China
+785,Nanjing Agricultural University,Nanjing,Jiangsu,China
+786,Luoyang Normal University,Luoyang,Henan,China
+787,Qingdao University of Science and Technology,Qingdao,Shandong,China
+788,Fudan Univerity,Shanghai,,China
+789,Undergraduate,Beijing,Beijing,China
+790,Xi'an university of architecture & technology,Xi'an,Shannxi,China
+791,"Beijing Institute of Technology, Zhuhai",Zhuhai,Guangdong,China
+792,Seattle University,Seattle,WA,USA
+793,Nanjing College of Information Technology,Nanjing,Jiangsu,China
+794,Harbin University of Science and Technology Rongcheng,Rongcheng,Shandong,China
+795,Nanjing Foreign Language School,Nanjing,Jiangsu,China
+796,Telkom University,Bandung,Indonesia,Indonesia
+797,Hainu University,Haikou,Hainan,China
+798,Shanghai Maritime University,Shanghai,Shanghai,China
+799,Huanggang Normal University,Huanggang,Hubei Province,China
+800,Ocean Univercity of China,Qingdao City Shandong Province,,China
+801,"Qinggong College, Hebei United University",Tangshan,Hebei,China
+802,University of Jinan,Jinan,Shandong,China
+803,Wuhan Univ.,Wuhan,Hubei,China
+804,Soochow university,Suzhou,,China
+805,Linyi Number 7 middle school,Linyi,Shandong Provience,China
+806,China University of Mining and Technology-Beijing,Beijing,,China
+807,Sichuan Normal University Chengdu College,Chengdu,Sichuan,China
+808,GuangDong Ocean University,Zhan Jiang,Guangdong,China
+809,Linnaeus University,Vaxjo,kronoberg,Sweden
+810,Dezhou University,Dezhou,Shandong,China
+811,Mount St. Mary's University,Emmitsburg,MD,USA
+812,Virginia Tech,Blacksburg,VA,USA
+813,ZhongKai University of Agriculture and Engineering,GuangZhou,GuangDong,China
+814,Indiana University Bloomington,Bloomington,IN,USA
+815,University of Wisconsin Milwaukee,Milwaukee,WI,USA
+816,Louisiana Tech University,Ruston,LA,USA
+817,Ohio University,Athens,OH,USA
+818,Miami University,Oxford,OH,USA
+819,Maryville College,Maryville,TN,USA
+820,University of Utah,Salt Lake City,UT,USA
+821,Duke University,Durham,NC,USA
+822,University of Liverpool,Liverpool,Merseyside,United Kingdom
+823,Wells College,Aurora,NY,USA
+824,Smith College,Northampton,MA,USA
+825,University of Denver,Denver,CO,USA
+826,Ithaca College,Ithaca,NY,USA
+827,University of Ontario Institute of Technology,Oshawa,Ontario,Canada
+828,Roanoke College,Salem,VA,USA
+829,University of Minnesota Duluth,Duluth,MN,USA
+830,Cal Poly Pomona,Pomona,CA,USA
+831,Olin College,Needham,MA,USA
+832,Kansas Wesleyan University,Salina,KS,USA
+833,Wentworth Institute of Technology,Boston,MA,USA
+834,Randolph College,Lynchburg,VA,USA
+835,The College of Idaho,Caldwell,ID,USA
+836,Regis University,Denver,CO,USA
+837,Metropolitan State University of Denver,Denver,CO,USA
+838,Cornell College,Mount Vernon,IA,USA
+839,Georgia College,Milledgeville,GA,USA
+840,The College of Wooster,Wooster,OH,USA
+841,College of Wooster,Wooster,OH,USA
+842,Snake River HS,Blackfoot,ID,USA
+843,Youngstown State University,Youngstown,OH,USA
+844,Kenyon College,Gambier,OH,USA
+845,Research Institution for computational science and Engineering,Hangzhou,,China
+846,Qingdao agricultural university,Qingdao,Shandong,China
+847,Nanjing Forestry University,Nanjing,,China
+848,Soochow universuty,Suzhou,,China
+849,Syracuse University,Syracuse,NY,USA
+850,Qingdao Agricultural Universiry,Qingdao,Shandong,China
+851,Shandong Jianzhu University,Jinan,Shandong,China
+852,Shaanxi Electronic Technical College,Xi'an,SHAANXI,China
+853,School of Information,Beijing,,China
+854,Fujian University of Technology,Fuzhou,Fujian,China
+855,ISS of Wuhan University,Wuhan,Hubei Province,China
+856,Beijing University of Chemical Technology,"Chaoyang District, Beijing",Beijing,China
+857,Bejing University of Chemical Technology,Chaoyang District,Beijing,China
+858,Yanshan University,Qinhuangdao,Hebei,China
+859,Northeast Normal University,Changchun,,China
+860,Jinhua Polytechnic,Jinhua,Zhejiang,China
+861,Hong Kong Baptist University,Kowloon,,Hong Kong
+862,Inner Mongolia University of Finance and Economics,Hohhot,Inner Mongolia,China
+863,"University of International Business and Economics, School of Finance",Beijing,,China
+864,Huaibei Normal University,Huaibei,Anhui,China
+865,Air Force Logistics College,Xuzhou,Jiangsu Province,China
+866,GuangDong Vocational College of Environmental Protetion Engineering,FoShan,GuangDong Province,China
+867,Jinshan College of Fujian Agriculture and Forestry University,Fuzhou,Fujian,China
+868,Shenzhen Middle School,Shenzhen,Guangdong,China
+869,Universitat AutÃ²noma de Barcelona,Bellaterra,Barcelona,Spain
+870,Zhejiang A&F University,Hangzhou,Zhejiang,China
+871,the Capital Normal University,Beijing,Asia,China
+872,Nottingham Trent University,Nottingham,,United Kingdom
+873,Chongqing University of Technology,Chongqing,,China
+874,shenzhen unviersity,Shenzhen,Guandong,China
+875,Chengdu College of Univ. of Elec. Sci. and Tech. of China,Chengdu,Sichuan,China
+876,University of Stirling,Stirling,,Scotland
+877,Maggie Walker Governors School,Richmond,VA,USA
+878,Northeast Agricultural University,Harbin,Heilongjiang,China
+879,Bucknell University,Lewisburg,PA,USA
+880,University of Science And Techology Of China,HeFei,AnHui,China
+881,Virginia Military Institute,Lexington,VA,USA
+882,Scuola Monotecnica Superiore Dongemenese,Beijing Dongcheng District,Municipality of Beijing,China
+883,Clarkson University,Potsdam,NY,USA
+884,Appalachian State University,Boone,NC,USA
+885,Brown University,Providence,RI,USA
+886,Carnegie Mellon University,Pittsburgh,PA,USA
+887,Saint Louis University,St. Louis,MO,USA
+888,University of San Diego,San Diego,CA,USA
+889,Illinois Institute of Technology,CHICAGO,IL,USA
+890,Tufts University,Medford,MA,USA
+891,Minnesota State University Moorhead,Moorhead,MN,USA
+892,Xavier University,Cincinnati,OH,USA
+893,The University of Western Ontario,London,ON,Canada
+894,University of Kentucky,Lexington,KY,USA
+895,Mercer University,Macon,GA,USA
+896,Sewanee: the University of the South,Sewanee,Tennessee,USA
+897,Amherst College,Amherst,MA,USA
+898,University of West Georgia,Carrollton,GA,USA
+899,Midlands Technical College,Columbia,SC,USA
+900,Rhodes College,Memphis,TN,USA
+901,Carroll College,Helena,MT,USA
+902,Lafayette College,Easton,PA,USA
+903,University of Texas at Austin,Austin,TX,USA
+904,Eastern Michigan University,Ypsilanti,MI,USA
+905,York University,Toronto,Ontario,Canada
+906,Asbury University,Wilmore,KY,USA
+907,University of Pittsburgh,Pittsburgh,PA,USA
+908,Georgia Southern University,Statesboro,GA,USA
+909,Dalton State College,Dalton,GA,USA
+910,Richard Stockton College of New Jersey,Galloway,NJ,USA
+911,Southern Connecticut State University,New Haven,CT,USA
+912,University of Minnesota,Minneapolis,MN,USA
+913,Colby College,Waterville,ME,USA
+914,Ramapo College of New Jersey,Mahwah,NJ,USA
+915,PLA University of Science and Technology,Nanjing,Jiangsu,China
+916,Emory University,Atlanta,GA,USA
+917,Southeastern Oklahoma State University,Durant,OK,USA
+918,Anhui University of Technology,Ma'anshan,,China
+919,Xiamen University of Technology,Xiamen,Fujian,China
+920,UC Berkeley,Berkeley,CA,USA
+921,Universidad Autonoma de Yucatan,Merida,Yucatan,mexico
+922,Nanchang Institute of Technology,Nanchang,Jiangxi,China
+923,Xi'an University of Finance & Economics,Xi'an,Shaanxi,China
+924,Liaoning Normal University,Dalian,Liaoning,China
+925,Jiangnan University,Wuxi,Jiangsu,China
+926,Yichun University,Yichun,Jiangxi,China
+927,"School of Mathematical Sciences,Nanjing Normal University",Nanjing,Jiangsu,China
+928,Colorado State University,Fort Collins,CO,USA
+929,The Stony Brook School,Stony Brook,NY,USA
+930,Wuxi Big Bridge Academy,Wuxi,Jiangsu,China
+931,Davidson College,Davidson,NC,USA
+932,Slippery Rock University,Slippery Rock,PA,USA
+933,Xiâ€™an University of Finance & Economics,Xi'an,Shaanxi,China
+934,Northwest University for Nationalities,Lanzhou,Gansu,China
+935,Cornell University,Ithaca,NY,USA
+936,Wuhan Uniersity,Wuhan,Hubei,China
+937,Hefei Normal University,Hefei,Anhui,China
+938,Rensselaer Polytechnic Institute,Troy,NY,USA
+939,Beijing Wuzi University,Beijing,Beijing,China
+940,University of Sci&Tech of China,Hefei,Anhui,China
+941,"International Institute of Information Technology, Hyderabad",Hyderabad,Telangana,India
+942,University of Helsinki,Helsinki,N/A,Finland
+943,Paivola School of Mathematics,Tarttila,,Finland
+944,Albion College,Albion,MI,USA
+945,Shandong Experimental High School,Jinan,Shandong,China
+946,College of Mobile Telecommunications. Chongqing University of Posts and Telecom.,Chongqing,,China
+947,Maths,Shanghai,,China
+948,University of Central Florida,Orlando,FL,USA
+949,"Northwestern Polytechnical University, P.R.CHINA",XI'AN,SHAANXI,China
+950,Kwangwoon University,Seoul,,South Korea
+951,University of Maryland,College Park,MD,USA
+952,Bard College,Annandale-on-Hudson,NY,USA
+953,"University of Minnesota, Twin Cities",Minneapolis,MN,USA
+954,Missouri Southern State University,Joplin,MO,USA
+955,Coe College,Cedar Rapids,IA,USA
+956,Penn State Abington,Abington,PA,USA
+957,The Pennsylvania State University,University Park,PA,USA
+958,Purdue University,West Lafayette,IN,USA
+959,University of Wisconsin - La Crosse,La Crosse,WI,USA
+960,Winthrop University,Rock Hill,SC,USA
+961,Georgetown University,Washington,DC,USA
+962,Salisbury University,Salisbury,MD,USA
+963,Morehead State University,Morehead,KY,USA
+964,University of Oklahoma,Norman,OK,USA
+965,Sonoma State University,Rohnert Park,CA,USA
+966,Oregon State University,Corvallis,OR,USA
